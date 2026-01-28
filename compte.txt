@@ -1,0 +1,13 @@
+NO_UTILISATEUR ------------MOT_DE_PASSE_UTI ----------TYPE_UTI
+5			abcdefg			Guide
+10			TK2024!			Guide
+15			00000			Administrateur
+20			12345			Guide
+25			blablabla			Guide
+30			IFT-2004!		Administrateur
+10000			CorrAli2024!		Client
+10001			nongagnadroj		Client
+10002			Alpare			Client
+10003			potato			Client
+10004			zyxw			Client
+10005			jlarose			Client		
